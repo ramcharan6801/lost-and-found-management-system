@@ -106,12 +106,48 @@
           </div>
 
           <div>
+            <label class="text-sm font-medium">Contact Phone</label>
+            <input name="contact_phone" type="tel" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm mt-1" />
+          </div>
+
+          <div>
             <label class="text-sm font-medium">Photo (optional)</label>
             <input name="image" type="file" accept="image/*" class="w-full text-sm mt-1" />
           </div>
 
           <button type="submit" class="w-full bg-slate-900 text-white py-2 rounded-lg text-sm font-medium hover:bg-slate-700 mt-2">
             Submit
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Item Detail Modal -->
+    <div id="detailModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-20 p-4">
+      <div class="bg-white rounded-xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-lg font-bold">Item Details</h2>
+          <button id="closeDetailModal" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+        </div>
+
+        <div id="detailContent">
+          <!-- filled dynamically by JS -->
+        </div>
+
+        <hr class="my-4 border-slate-200" />
+
+        <h3 class="font-semibold text-sm mb-2">Messages</h3>
+        <div id="messageThread" class="space-y-2 mb-4 max-h-48 overflow-y-auto">
+          <!-- messages inserted here -->
+        </div>
+
+        <form id="messageForm" class="space-y-2">
+          <input type="hidden" name="item_id" id="messageItemId" />
+          <input name="sender_name" required placeholder="Your name" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+          <input name="sender_contact" placeholder="Your email or phone (optional)" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+          <textarea name="message" required rows="2" placeholder="e.g. I think this is mine, here's a detail to verify..." class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm"></textarea>
+          <button type="submit" class="w-full bg-slate-900 text-white py-2 rounded-lg text-sm font-medium hover:bg-slate-700">
+            Send Message
           </button>
         </form>
       </div>
