@@ -1,7 +1,7 @@
 import './style.css'
 
-const API_URL = 'http://localhost:5001/api/items'
-const MESSAGES_URL = 'http://localhost:5001/api/messages'
+const API_URL = 'https://lost-and-found-management-system-x1aw.onrender.com/api/items'
+const MESSAGES_URL = 'https://lost-and-found-management-system-x1aw.onrender.com/api/messages'
 
 const itemsGrid = document.getElementById('itemsGrid')
 const emptyMessage = document.getElementById('emptyMessage')
